@@ -26,8 +26,8 @@ document.getElementById("calc").addEventListener("click", () => {
         return;
     }
     const value = calculate(a, b, operation.value);
-    // result.textContent = "Результат: " + value;
-    result.textContent = "Результат: " + undefinedVariable;
+    result.textContent = "Результат: " + value;
+
 });
 
 document.getElementById("clear").addEventListener("click", () => {
